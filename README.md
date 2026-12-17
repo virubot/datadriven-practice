@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-12-17 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-12-17 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-12-17 |
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-12-17 |
