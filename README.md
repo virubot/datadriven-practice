@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-12-17 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-12-17 |
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-12-17 |
 | [Unused Read Tokens](./practice/sql/unused-read-tokens) | SQL | Easy | 2026-12-17 |
