@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-17 |
 | [The Tiebreaker](./practice/sql/the-tiebreaker) | SQL | Easy | 2026-12-17 |
 | [Timeout Status Records](./practice/sql/timeout-status-records) | SQL | Easy | 2026-12-17 |
 | [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Easy | 2026-12-17 |
