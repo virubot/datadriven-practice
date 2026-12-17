@@ -1,0 +1,18 @@
+# Top 10 CPU-Heavy Nodes
+
+*The 10 hungriest nodes.*
+
+[SQL · Easy · on DataDriven](https://datadriven.io/problems/top_10_cpu_heavy_nodes)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-12-17 |
+| Accepted | on the first submission |
+| Time | 2 min |
+| Hints | none |
+| Query complexity | O(n log n), optimal |
+| Concepts | Row Limiting, Sorting Results, Query Basics |
+
+The accepted solution is in [`solution.sql`](./solution.sql).
