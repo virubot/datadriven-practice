@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-12-18 |
 | [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-12-18 |
 | [Successful Pipeline Runs](./practice/sql/successful-pipeline-runs) | SQL | Medium | 2026-12-18 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-12-18 |
