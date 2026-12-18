@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-12-18 |
 | [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-12-18 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-12-18 |
 | [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-12-18 |
