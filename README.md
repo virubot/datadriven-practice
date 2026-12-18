@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-18 |
 | [Slow Production Deploys](./practice/sql/slow-production-deploys) | SQL | Medium | 2026-12-18 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-18 |
 | [The Cloud Bill](./practice/sql/the-cloud-bill) | SQL | Hard | 2026-12-18 |
