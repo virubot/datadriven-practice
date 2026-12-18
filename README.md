@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Deployed Models by Framework](./practice/sql/deployed-models-by-framework) | SQL | Medium | 2026-12-18 |
 | [Fresh Ink](./practice/sql/fresh-ink) | SQL | Medium | 2026-12-18 |
 | [Top Region by Order Volume](./practice/sql/top-region-by-order-volume) | SQL | Medium | 2026-12-18 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-12-18 |
