@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-12-19 |
 | [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-12-18 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-18 |
 | [Slow Production Deploys](./practice/sql/slow-production-deploys) | SQL | Medium | 2026-12-18 |
