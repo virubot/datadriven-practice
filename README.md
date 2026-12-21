@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-12-21 |
 | [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-12-19 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-12-19 |
 | [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-12-19 |
