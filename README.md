@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Still on the Shelf](./practice/sql/still-on-the-shelf) | SQL | Medium | 2026-12-21 |
 | [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-12-21 |
 | [High Volume Batch Jobs](./practice/sql/high-volume-batch-jobs) | SQL | Medium | 2026-12-21 |
 | [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-12-21 |
