@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Auth Service Health Checks](./practice/sql/auth-service-health-checks) | SQL | Easy | 2026-12-21 |
 | [Still on the Shelf](./practice/sql/still-on-the-shelf) | SQL | Medium | 2026-12-21 |
 | [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-12-21 |
 | [High Volume Batch Jobs](./practice/sql/high-volume-batch-jobs) | SQL | Medium | 2026-12-21 |
