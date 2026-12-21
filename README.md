@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2026-12-21 |
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-12-21 |
 | [Auth Service Health Checks](./practice/sql/auth-service-health-checks) | SQL | Easy | 2026-12-21 |
 | [Still on the Shelf](./practice/sql/still-on-the-shelf) | SQL | Medium | 2026-12-21 |
