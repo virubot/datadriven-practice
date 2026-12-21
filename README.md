@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High Volume Batch Jobs](./practice/sql/high-volume-batch-jobs) | SQL | Medium | 2026-12-21 |
 | [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-12-21 |
 | [Retargeting Campaign Impressions](./practice/sql/retargeting-campaign-impressions) | SQL | Easy | 2026-12-21 |
 | [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Medium | 2026-12-21 |
