@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Messages Containing Keyword](./practice/sql/messages-containing-keyword) | SQL | Easy | 2026-12-21 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-12-21 |
 | [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-12-21 |
 | [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-12-21 |
