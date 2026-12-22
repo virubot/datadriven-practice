@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-22 |
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Easy | 2026-12-22 |
 | [Content Mix](./practice/sql/content-mix) | SQL | Easy | 2026-12-22 |
 | [Well Read](./practice/python/well-read) | Python | Hard | 2026-12-21 |
