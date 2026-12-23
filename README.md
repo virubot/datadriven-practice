@@ -75,7 +75,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-12-17 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-12-17 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-17 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-12-17 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-17 |
 
 <!-- datadriven:index:end -->
 
