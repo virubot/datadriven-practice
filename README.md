@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-12-21 |
 | [Auth Service Health Checks](./practice/sql/auth-service-health-checks) | SQL | Easy | 2026-12-21 |
 | [Still on the Shelf](./practice/sql/still-on-the-shelf) | SQL | Medium | 2026-12-21 |
-| [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-12-21 |
+| [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-12-21 |
 | [High Volume Batch Jobs](./practice/sql/high-volume-batch-jobs) | SQL | Medium | 2026-12-21 |
 | [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-12-21 |
 | [Retargeting Campaign Impressions](./practice/sql/retargeting-campaign-impressions) | SQL | Easy | 2026-12-21 |
