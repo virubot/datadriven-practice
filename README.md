@@ -65,7 +65,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [The Tiebreaker](./practice/sql/the-tiebreaker) | SQL | Easy | 2026-12-17 |
 | [Timeout Status Records](./practice/sql/timeout-status-records) | SQL | Easy | 2026-12-17 |
 | [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Easy | 2026-12-17 |
-| [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-12-17 |
+| [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-12-17 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-12-17 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-12-17 |
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-12-17 |
