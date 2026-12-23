@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-12-21 |
 | [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-12-21 |
 | [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-12-21 |
-| [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-12-19 |
+| [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-12-19 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-12-19 |
 | [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-12-19 |
 | [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-12-19 |
