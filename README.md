@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-18 |
 | [Slow Production Deploys](./practice/sql/slow-production-deploys) | SQL | Medium | 2026-12-18 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-18 |
-| [The Cloud Bill](./practice/sql/the-cloud-bill) | SQL | Hard | 2026-12-18 |
+| [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-12-18 |
 | [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Easy | 2026-12-18 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-12-18 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-12-18 |
