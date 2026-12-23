@@ -65,7 +65,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-12-18 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-12-17 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-17 |
-| [The Tiebreaker](./practice/sql/the-tiebreaker) | SQL | Easy | 2026-12-17 |
+| [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-12-17 |
 | [Timeout Status Records](./practice/sql/timeout-status-records) | SQL | Easy | 2026-12-17 |
 | [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Easy | 2026-12-17 |
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-12-17 |
