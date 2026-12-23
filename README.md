@@ -51,7 +51,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Fresh Ink](./practice/sql/fresh-ink) | SQL | Medium | 2026-12-18 |
 | [Top Region by Order Volume](./practice/sql/top-region-by-order-volume) | SQL | Medium | 2026-12-18 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-12-18 |
-| [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-12-18 |
+| [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-12-18 |
 | [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Easy | 2026-12-18 |
 | [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-12-18 |
 | [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-12-18 |
