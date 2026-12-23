@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-12-23 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-23 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-12-23 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-22 |
