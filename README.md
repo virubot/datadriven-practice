@@ -56,7 +56,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-12-18 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-12-18 |
 | [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Easy | 2026-12-18 |
-| [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-12-18 |
+| [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-12-18 |
 | [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-12-18 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-12-18 |
 | [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-12-18 |
