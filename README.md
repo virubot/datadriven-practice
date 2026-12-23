@@ -74,7 +74,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Both Sides of the Shelf](./practice/sql/both-sides-of-the-shelf) | SQL | Medium | 2026-12-17 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-12-17 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-12-17 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-17 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-12-17 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-17 |
 
 <!-- datadriven:index:end -->
