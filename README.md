@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Content Mix](./practice/sql/content-mix) | SQL | Easy | 2026-12-22 |
 | [Well Read](./practice/python/well-read) | Python | Hard | 2026-12-21 |
 | [Flags of Our Own](./practice/sql/flags-of-our-own) | SQL | Medium | 2026-12-21 |
-| [Clicked Ad Impressions](./practice/sql/clicked-ad-impressions) | SQL | Easy | 2026-12-21 |
+| [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-12-21 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2026-12-21 |
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-12-21 |
 | [Auth Service Health Checks](./practice/sql/auth-service-health-checks) | SQL | Easy | 2026-12-21 |
