@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-12-23 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-22 |
 | [Seen or Ignored](./practice/sql/seen-or-ignored) | SQL | Medium | 2026-12-22 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-22 |
