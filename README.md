@@ -57,7 +57,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-12-18 |
 | [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Easy | 2026-12-18 |
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-12-18 |
-| [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-12-18 |
+| [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-12-18 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-12-18 |
 | [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-12-18 |
 | [The Ones That Finish](./practice/sql/the-ones-that-finish) | SQL | Medium | 2026-12-18 |
