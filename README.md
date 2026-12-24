@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Heavy Lifting](./practice/sql/heavy-lifting) | SQL | Medium | 2026-12-21 |
 | [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-12-21 |
 | [The Ad Came Back](./practice/sql/the-ad-came-back) | SQL | Easy | 2026-12-21 |
-| [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Medium | 2026-12-21 |
+| [The Seventh Letter](./practice/sql/the-seventh-letter) | SQL | Medium | 2026-12-21 |
 | [Platform Team Mobile Flags](./practice/sql/platform-team-mobile-flags) | SQL | Easy | 2026-12-21 |
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-12-21 |
 | [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-12-21 |
