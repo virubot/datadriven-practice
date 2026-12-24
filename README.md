@@ -55,7 +55,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Quiet Territory](./practice/sql/quiet-territory) | SQL | Medium | 2026-12-18 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-12-18 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-12-18 |
-| [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Easy | 2026-12-18 |
+| [Worst Things First](./practice/sql/worst-things-first) | SQL | Easy | 2026-12-18 |
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-12-18 |
 | [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-12-18 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-12-18 |
