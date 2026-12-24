@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Still Going Live](./practice/sql/still-going-live) | SQL | Medium | 2026-12-18 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-18 |
 | [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-12-18 |
-| [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Easy | 2026-12-18 |
+| [Failed Inspection](./practice/sql/failed-inspection) | SQL | Easy | 2026-12-18 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-12-18 |
 | [The Eastern Fleet](./practice/sql/the-eastern-fleet) | SQL | Easy | 2026-12-18 |
 | [Live in Name Only](./practice/sql/live-in-name-only) | SQL | Medium | 2026-12-18 |
