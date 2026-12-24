@@ -42,7 +42,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-12-19 |
 | [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-19 |
 | [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-12-19 |
-| [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-12-18 |
+| [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-12-18 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-18 |
 | [Still Going Live](./practice/sql/still-going-live) | SQL | Medium | 2026-12-18 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-18 |
