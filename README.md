@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Seen or Ignored](./practice/sql/seen-or-ignored) | SQL | Medium | 2026-12-22 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-22 |
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Easy | 2026-12-22 |
-| [Content Mix](./practice/sql/content-mix) | SQL | Easy | 2026-12-22 |
+| [The Uncredited Hours](./practice/sql/the-uncredited-hours) | SQL | Easy | 2026-12-22 |
 | [Well Read](./practice/python/well-read) | Python | Hard | 2026-12-21 |
 | [Flags of Our Own](./practice/sql/flags-of-our-own) | SQL | Medium | 2026-12-21 |
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-12-21 |
