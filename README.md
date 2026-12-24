@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [The Seventh Letter](./practice/sql/the-seventh-letter) | SQL | Medium | 2026-12-21 |
 | [Platform Team Mobile Flags](./practice/sql/platform-team-mobile-flags) | SQL | Easy | 2026-12-21 |
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-12-21 |
-| [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-12-21 |
+| [Let Off Easy](./practice/sql/let-off-easy) | SQL | Medium | 2026-12-21 |
 | [The Final Cut](./practice/sql/the-final-cut) | SQL | Easy | 2026-12-21 |
 | [Silence at the Gate](./practice/sql/silence-at-the-gate) | SQL | Easy | 2026-12-21 |
 | [Pictures from the Edge](./practice/sql/pictures-from-the-edge) | SQL | Easy | 2026-12-21 |
