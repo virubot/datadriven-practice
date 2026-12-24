@@ -40,7 +40,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-12-21 |
 | [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-12-19 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-12-19 |
-| [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-12-19 |
+| [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-19 |
 | [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-12-19 |
 | [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-12-18 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-18 |
