@@ -59,7 +59,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-12-18 |
 | [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-12-18 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-12-18 |
-| [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-12-18 |
+| [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-12-18 |
 | [The Ones That Finish](./practice/sql/the-ones-that-finish) | SQL | Medium | 2026-12-18 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-12-18 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-12-18 |
