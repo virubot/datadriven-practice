@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-12-18 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-18 |
 | [Still Going Live](./practice/sql/still-going-live) | SQL | Medium | 2026-12-18 |
-| [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-18 |
+| [Per My Last Message](./practice/sql/per-my-last-message) | SQL | Hard | 2026-12-18 |
 | [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-12-18 |
 | [Failed Inspection](./practice/sql/failed-inspection) | SQL | Easy | 2026-12-18 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-12-18 |
