@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Pictures from the Edge](./practice/sql/pictures-from-the-edge) | SQL | Easy | 2026-12-21 |
 | [Early Murmurs](./practice/sql/early-murmurs) | SQL | Easy | 2026-12-21 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-12-21 |
-| [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-12-21 |
+| [Closing Out Spring](./practice/sql/closing-out-spring) | SQL | Easy | 2026-12-21 |
 | [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-12-21 |
 | [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-12-19 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-12-19 |
