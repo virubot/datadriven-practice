@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Easy | 2026-12-18 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-12-18 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-12-18 |
-| [Deployed Models by Framework](./practice/sql/deployed-models-by-framework) | SQL | Medium | 2026-12-18 |
+| [Live in Name Only](./practice/sql/live-in-name-only) | SQL | Medium | 2026-12-18 |
 | [Fresh Ink](./practice/sql/fresh-ink) | SQL | Medium | 2026-12-18 |
 | [Quiet Territory](./practice/sql/quiet-territory) | SQL | Medium | 2026-12-18 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-12-18 |
