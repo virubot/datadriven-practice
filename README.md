@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-12-21 |
 | [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-12-21 |
 | [Non-Draft Content](./practice/sql/non-draft-content) | SQL | Easy | 2026-12-21 |
-| [Gateway Connection Timeouts](./practice/sql/gateway-connection-timeouts) | SQL | Easy | 2026-12-21 |
+| [Silence at the Gate](./practice/sql/silence-at-the-gate) | SQL | Easy | 2026-12-21 |
 | [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-12-21 |
 | [Early Murmurs](./practice/sql/early-murmurs) | SQL | Easy | 2026-12-21 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-12-21 |
