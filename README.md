@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Still on the Shelf](./practice/sql/still-on-the-shelf) | SQL | Medium | 2026-12-21 |
 | [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-12-21 |
 | [Heavy Lifting](./practice/sql/heavy-lifting) | SQL | Medium | 2026-12-21 |
-| [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-12-21 |
+| [Slim Pickings](./practice/sql/slim-pickings) | SQL | Medium | 2026-12-21 |
 | [The Ad Came Back](./practice/sql/the-ad-came-back) | SQL | Easy | 2026-12-21 |
 | [The Seventh Letter](./practice/sql/the-seventh-letter) | SQL | Medium | 2026-12-21 |
 | [Cleared for Launch](./practice/sql/cleared-for-launch) | SQL | Easy | 2026-12-21 |
