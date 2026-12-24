@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-12-21 |
 | [The Final Cut](./practice/sql/the-final-cut) | SQL | Easy | 2026-12-21 |
 | [Silence at the Gate](./practice/sql/silence-at-the-gate) | SQL | Easy | 2026-12-21 |
-| [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-12-21 |
+| [Pictures from the Edge](./practice/sql/pictures-from-the-edge) | SQL | Easy | 2026-12-21 |
 | [Early Murmurs](./practice/sql/early-murmurs) | SQL | Easy | 2026-12-21 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-12-21 |
 | [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-12-21 |
