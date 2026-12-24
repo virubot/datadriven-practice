@@ -72,7 +72,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-12-17 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-12-17 |
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-12-17 |
-| [Unused Read Tokens](./practice/sql/unused-read-tokens) | SQL | Easy | 2026-12-17 |
+| [Keys Never Turned](./practice/sql/keys-never-turned) | SQL | Easy | 2026-12-17 |
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-12-17 |
 | [Both Sides of the Shelf](./practice/sql/both-sides-of-the-shelf) | SQL | Medium | 2026-12-17 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-12-17 |
