@@ -1,6 +1,6 @@
 # North of the Line
 
-*A payroll, a bar, and the people standing on the far side of it.*
+*A hundred grand falls just short*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/north_of_the_line)
 
