@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-12-29 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-12-29 |
 | [Rich Enough to Be Seen](./practice/sql/rich-enough-to-be-seen) | SQL | Medium | 2026-12-29 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-29 |
