@@ -1,0 +1,18 @@
+# The Words That Page Us
+
+*The chat knew about the outage*
+
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_words_that_page_us)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-12-29 |
+| Accepted | on the first submission |
+| Time | 19 min |
+| Hints | none |
+| Query complexity | O(n), optimal |
+| Concepts | Date Truncation, Inner Joins, Pattern Matching, Query Basics, Filtering |
+
+The accepted solution is in [`solution.sql`](./solution.sql).
