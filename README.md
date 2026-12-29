@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-12-29 |
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-12-29 |
 | [The Words That Page Us](./practice/sql/the-words-that-page-us) | SQL | Medium | 2026-12-29 |
 | [The Namesakes](./practice/sql/the-namesakes) | SQL | Easy | 2026-12-25 |
