@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Rich Enough to Be Seen](./practice/sql/rich-enough-to-be-seen) | SQL | Medium | 2026-12-29 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-29 |
 | [Dead Air](./practice/sql/dead-air) | SQL | Easy | 2026-12-29 |
 | [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-29 |
