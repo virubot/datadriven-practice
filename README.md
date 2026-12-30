@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-30 |
 | [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-30 |
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-12-30 |
 | [Friends in High Places](./practice/sql/friends-in-high-places) | SQL | Medium | 2026-12-30 |
