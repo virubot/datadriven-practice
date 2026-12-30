@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Fast Company](./practice/sql/fast-company) | SQL | Easy | 2026-12-30 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-30 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-12-29 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-12-29 |
