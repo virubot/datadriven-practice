@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/virubot), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-12-31 |
 | [Where the Money Goes](./practice/sql/where-the-money-goes) | SQL | Medium | 2026-12-31 |
 | [Happy Enough](./practice/sql/happy-enough) | SQL | Easy | 2026-12-30 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-30 |
